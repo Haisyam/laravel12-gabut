@@ -1,0 +1,62 @@
+Deskripsi
+
+Buatlah sebuah website informasi menggunakan Laravel 12 (dengan Vite), MySQL, dan TailwindCSS. Website ini memiliki tampilan modern profesional dengan konsep glassmorphism (warna dasar putih susu & biru). Struktur kode harus clean, rapi, dan mengikuti best practice.
+
+Spesifikasi Website
+
+1. Halaman Home
+- Navbar: Tampilkan logo/nama website dan navigasi ke halaman Login.
+- Carousel Gambar: Gambar carousel dapat diatur dari dashboard admin.
+- Linktree: Tombol yang mengarahkan ke beberapa link yang dapat diatur dari dashboard.
+- Modal Pop Up Informasi: Pop up informasi dinamis, kontennya juga bisa diatur dari dashboard.
+- Desain: Gunakan TailwindCSS, gaya glassmorphism (putih susu, biru, rounded, shadow).
+
+2. Halaman Login
+- Form login standar untuk autentikasi admin.
+- Redirect ke dashboard jika sudah login.
+
+3. Halaman Dashboard (Admin Only)
+- CRUD Carousel: Tambah/edit/hapus gambar carousel.
+- CRUD Linktree: Tambah/edit/hapus link linktree.
+- CRUD Popup Info: Tambah/edit/hapus konten popup.
+- Desain UI/UX modern, clean, dan tetap glassmorphism.
+
+Stack & Tools
+
+- Laravel 12 (Vite + Blade)
+- TailwindCSS (Lates)
+- MySQL (sebagai DB utama)
+- Laravel Breeze atau Jetstream untuk autentikasi (boleh pilih satu)
+- Laravel Eloquent untuk ORM
+
+
+
+
+
+
+Create a complete web information platform using Laravel 12 with Vite, MySQL, and TailwindCSS.
+
+1. Home Page:
+- Includes a modern navbar (with brand/logo and a Login link).
+- Contains a dynamic image carousel (image data fetched from database).
+- A "Linktree" section or button, where users can see/click links (links can be set via admin panel).
+- Modal popup for showing information (content managed by admin).
+- Design must use glassmorphism (milky white & blue, rounded, soft shadow, clean & professional).
+
+2. Login Page:
+- Standard login form (admin only), redirect to dashboard on success.
+
+3. Dashboard Page:
+- Only accessible by authenticated admin.
+- Manage CRUD for carousel images.
+- Manage CRUD for Linktree links.
+- Manage CRUD for popup information.
+- All CRUD must have modern, responsive UI/UX using Tailwind and glassmorphism style.
+
+
+- Use Laravel Breeze or Jetstream for authentication (choose one).
+- Use Eloquent for DB operations.
+- Use clean, organized folder/file structure, follow Laravel best practices.
+- show ALL code (models, controllers, views/blade, migrations, routes, Tailwind config, main layout).
+- No missing parts—give the full code so it can be used as reference or starting point for real project.
+- UI must look like a modern, professional SaaS or startup site (not oldschool admin panel).
